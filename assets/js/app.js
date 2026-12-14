@@ -294,48 +294,115 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     ];
 
+    const INITIAL_VISIBLE_NEWS = 7; // 1 destacada + 6 cápsulas en 2 filas de 3
+    let visibleNewsLimit = INITIAL_VISIBLE_NEWS;
+
+    function escapeHtml(str) {
+        return String(str ?? '')
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
+    }
+
+    function openNewsModal(article) {
+        if (!article || !newsModal) return;
+        newsModalImg.src = article.image;
+        newsModalImg.alt = article.title;
+        newsModalDate.textContent = article.date;
+        newsModalTitle.textContent = article.title;
+        newsModalContent.textContent = article.content;
+        newsModal.classList.add('active');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function buildNewsCardHtml(article, index, isFeatured) {
+        const badgeHtml = isFeatured
+            ? `<div class="news-meta-row"><span class="news-date">${escapeHtml(article.date)}</span><span class="news-badge-latest">Latest</span></div>`
+            : `<span class="news-date">${escapeHtml(article.date)}</span>`;
+
+        return `
+            <article class="news-card${isFeatured ? ' news-card--featured' : ''}" data-animate>
+                <div class="news-thumb" data-index="${index}">
+                    <img src="${escapeHtml(article.image)}" alt="${escapeHtml(article.title)}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='assets/img/brand/banner-img10.png';">
+                </div>
+                <div class="news-body">
+                    ${badgeHtml}
+                    <h3 class="news-title">${escapeHtml(article.title)}</h3>
+                    <p class="news-excerpt">${escapeHtml(article.excerpt)}</p>
+                    <button type="button" class="btn-read-more" data-index="${index}">
+                        Read More <i class="las la-arrow-right" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </article>
+        `;
+    }
+
     function renderNewsItems(newsItems) {
         if (!newsItems || newsItems.length === 0) {
+            newsGrid.className = 'news-grid news-layout--empty';
             newsGrid.innerHTML = `
                 <div style="text-align: center; color: var(--text-muted); padding: 2rem; width: 100%;">
-                    <p>No recent news articles published yet. Upload your text and photo to the /noticias folder.</p>
+                    <p>No recent news articles published yet.</p>
                 </div>
             `;
             return;
         }
 
-        newsGrid.innerHTML = newsItems.map((article, index) => `
-            <article class="news-card" data-animate>
-                <div class="news-thumb">
-                    <img src="${article.image}" alt="${article.title}" loading="lazy" onerror="this.onerror=null;this.src='assets/img/brand/banner-img10.png';">
-                </div>
-                <div class="news-body">
-                    <span class="news-date">${article.date}</span>
-                    <h3 class="news-title">${article.title}</h3>
-                    <p class="news-excerpt">${article.excerpt}</p>
-                    <button class="btn-read-more" data-index="${index}">
-                        Read More <i class="las la-arrow-right"></i>
+        const total = newsItems.length;
+        const shownItems = newsItems.slice(0, visibleNewsLimit);
+
+        // Estructura dinámica de cápsulas según número de noticias
+        let layoutClass = 'news-layout--editorial';
+        let featureFirst = false;
+
+        if (total === 1) {
+            layoutClass = 'news-layout--single';
+            featureFirst = true;
+        } else if (total === 2) {
+            layoutClass = 'news-layout--duo';
+        } else if (total === 3) {
+            layoutClass = 'news-layout--trio';
+        } else {
+            layoutClass = 'news-layout--editorial';
+            featureFirst = true;
+        }
+
+        newsGrid.className = `news-grid ${layoutClass}`;
+        newsGrid.dataset.count = String(total);
+
+        let html = shownItems
+            .map((article, index) => buildNewsCardHtml(article, index, featureFirst && index === 0))
+            .join('');
+
+        if (total > visibleNewsLimit) {
+            const remaining = total - visibleNewsLimit;
+            html += `
+                <div class="news-load-more-wrap">
+                    <button type="button" class="btn-outline-gold news-load-more-btn" id="newsLoadMoreBtn">
+                        Load More News (${remaining})
                     </button>
                 </div>
-            </article>
-        `).join('');
+            `;
+        }
+
+        newsGrid.innerHTML = html;
 
         newsGrid.querySelectorAll('.btn-read-more, .news-thumb').forEach(el => {
             el.addEventListener('click', (e) => {
-                const card = e.currentTarget.closest('.news-card');
-                const btn = card ? card.querySelector('.btn-read-more') : e.currentTarget;
-                const idx = parseInt(btn.getAttribute('data-index'), 10);
-                const article = newsItems[idx];
-                if (!article) return;
-                newsModalImg.src = article.image;
-                newsModalImg.alt = article.title;
-                newsModalDate.textContent = article.date;
-                newsModalTitle.textContent = article.title;
-                newsModalContent.textContent = article.content;
-                newsModal.classList.add('active');
-                document.body.style.overflow = 'hidden';
+                const idx = parseInt(e.currentTarget.getAttribute('data-index'), 10);
+                openNewsModal(newsItems[idx]);
             });
         });
+
+        const loadMoreBtn = document.getElementById('newsLoadMoreBtn');
+        if (loadMoreBtn) {
+            loadMoreBtn.addEventListener('click', () => {
+                visibleNewsLimit += 6;
+                renderNewsItems(newsItems);
+            });
+        }
 
         observeAnimations();
     }
@@ -343,7 +410,7 @@ document.addEventListener('DOMContentLoaded', () => {
     async function loadNews() {
         if (!newsGrid) return;
         try {
-            const res = await fetch('api/news.php');
+            const res = await fetch('api/news.php', { cache: 'no-store' });
             if (!res.ok) throw new Error('PHP API not available');
             const text = await res.text();
             if (text.trim().startsWith('<?php')) throw new Error('PHP not executed on static host');
@@ -351,7 +418,7 @@ document.addEventListener('DOMContentLoaded', () => {
             renderNewsItems(newsItems);
         } catch (e) {
             try {
-                const resJson = await fetch('noticias/news.json');
+                const resJson = await fetch('noticias/news.json', { cache: 'no-store' });
                 if (!resJson.ok) throw new Error('Static JSON not available');
                 const newsItems = await resJson.json();
                 renderNewsItems(newsItems);

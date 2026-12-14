@@ -5,8 +5,9 @@ Options -Indexes
 <IfModule mod_rewrite.c>
     RewriteEngine On
 
-    # Bloquear acceso directo a api/PHPMailer/
+    # Bloquear acceso directo a api/PHPMailer/ y admin/config.php
     RewriteRule ^api/PHPMailer/ - [F,L]
+    RewriteRule ^admin/config\.php$ - [F,L]
 
     # Redirigir HTTP o dominio sin www -> https://www.barcinomeats.co.uk
     RewriteCond %{HTTPS} !=on [OR]
