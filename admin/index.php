@@ -377,8 +377,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             }
         }
 
-        // Regenerar noticias/news.json
-        scanBarcinoNews($noticiasDir, true);
+        // Regenerar noticias/news.json y sincronizar index.html / llms.txt / sitemap.xml
+        $updatedArticles = scanBarcinoNews($noticiasDir, true);
+        if (function_exists('syncNewsToStaticFiles')) {
+            syncNewsToStaticFiles($updatedArticles, dirname($noticiasDir));
+        }
 
         $msg = $isEditing ? 'Noticia actualizada correctamente.' : 'Noticia publicada correctamente en la web.';
         redirectWithFlash('success', $msg);
@@ -410,7 +413,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             }
         }
 
-        scanBarcinoNews($noticiasDir, true);
+        $updatedArticles = scanBarcinoNews($noticiasDir, true);
+        if (function_exists('syncNewsToStaticFiles')) {
+            syncNewsToStaticFiles($updatedArticles, dirname($noticiasDir));
+        }
         redirectWithFlash('success', 'Noticia eliminada correctamente.');
     }
 }

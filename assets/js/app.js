@@ -288,7 +288,7 @@ document.addEventListener('DOMContentLoaded', () => {
             title: "A Great Honour and Privilege: Joining The Worshipful Company of Butchers",
             excerpt: "I am delighted and honoured to share that I have been accepted as a member of The Worshipful Company of Butchers in London.",
             content: "I am delighted and honoured to share that I have been accepted as a member of The Worshipful Company of Butchers in London.\n\nJoining such a historic institution, with centuries of tradition and a strong connection to the meat and food industry, is a great privilege for me both personally and professionally.\n\nI would like to express my sincere thanks to everyone who has supported and encouraged me throughout this process, especially Paul, Miles and Carla, for their kindness, guidance and assistance.\n\nI look forward to becoming part of this distinguished community, contributing to its traditions and values, and building new relationships with fellow members.\n\nA very special moment and a great honour.\n\nThank you, The Worshipful Company of Butchers, for this opportunity.",
-            image: "noticias/noticia_06_09_2026/cabecera.png",
+            image: "noticias/noticia_06_09_2026/cabecera.webp",
             date: "06 Sep 2026",
             timestamp: 1788696000
         }
@@ -325,7 +325,7 @@ document.addEventListener('DOMContentLoaded', () => {
         return `
             <article class="news-card${isFeatured ? ' news-card--featured' : ''}" data-animate>
                 <div class="news-thumb" data-index="${index}">
-                    <img src="${escapeHtml(article.image)}" alt="${escapeHtml(article.title)}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='assets/img/brand/banner-img10.png';">
+                    <img src="${escapeHtml(article.image)}" alt="${escapeHtml(article.title)}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='assets/img/brand/banner-img10.webp';">
                 </div>
                 <div class="news-body">
                     ${badgeHtml}

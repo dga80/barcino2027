@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 
 <head>
     <meta charset="utf-8">
@@ -10,29 +10,62 @@
 
     <!-- Open Graph / Social Sharing -->
     <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_GB">
     <meta property="og:site_name" content="Barcino Meats">
     <meta property="og:title" content="BARCINOMEATS - Quality Meat Importers & Distributors">
     <meta property="og:description" content="Importing and delivering Spain's finest meats throughout the UK and Ireland. BRC accredited butchery products.">
     <meta property="og:url" content="https://www.barcinomeats.co.uk/">
-    <meta property="og:image" content="https://www.barcinomeats.co.uk/assets/img/brand/logo-light_P175_2.png">
+    <meta property="og:image" content="https://www.barcinomeats.co.uk/assets/img/brand/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="BARCINOMEATS - Quality Meat Importers & Distributors">
     <meta name="twitter:description" content="Importing and delivering Spain's finest meats throughout the UK and Ireland. BRC accredited butchery products.">
-    <meta name="twitter:image" content="https://www.barcinomeats.co.uk/assets/img/brand/logo-light_P175_2.png">
+    <meta name="twitter:image" content="https://www.barcinomeats.co.uk/assets/img/brand/og-image.jpg">
 
-    <!-- Structured Data (Organization) -->
+    <!-- Structured Data (Entity Graph) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "Barcino Meats LTD",
+      "@type": "WebSite",
+      "@id": "https://www.barcinomeats.co.uk/#website",
+      "url": "https://www.barcinomeats.co.uk/",
+      "name": "Barcino Meats",
+      "description": "Importing and delivering Spain's finest meats throughout the UK and Ireland. BRCGS accredited butchery products.",
+      "inLanguage": "en-GB",
+      "publisher": {
+        "@id": "https://www.barcinomeats.co.uk/#organization"
+      }
+    },
+    {
+      "@type": [
+        "Organization",
+        "WholesaleStore"
+      ],
+      "@id": "https://www.barcinomeats.co.uk/#organization",
+      "name": "Barcino Meats Ltd",
+      "alternateName": "Barcino Meats",
       "url": "https://www.barcinomeats.co.uk/",
       "logo": "https://www.barcinomeats.co.uk/assets/img/brand/logo-light_P175_2.png",
-      "description": "Importing and delivering Spain's finest meats throughout the UK and Ireland. BRC accredited butchery products.",
+      "image": "https://www.barcinomeats.co.uk/assets/img/brand/og-image.jpg",
+      "description": "Wholesale meat importer and distributor founded in 2022, importing and delivering Spain's finest fresh and frozen pork, young bull, OTM beef, suckling pig, turkey, mutton and prepared meats throughout the UK and Ireland with full customs documentation and BRCGS accredited quality.",
+      "foundingDate": "2022",
       "email": "pedro@barcinomeats.co.uk",
       "telephone": "+448002884233",
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Ireland"
+        }
+      ],
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Calle Can Bigoti 10",
@@ -41,14 +74,688 @@
         "addressRegion": "Barcelona",
         "addressCountry": "ES"
       },
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "telephone": "+448002884233",
+          "contactType": "sales",
+          "areaServed": [
+            "GB",
+            "IE"
+          ],
+          "availableLanguage": [
+            "English",
+            "Spanish"
+          ]
+        },
+        {
+          "@type": "ContactPoint",
+          "telephone": "+34681254207",
+          "contactType": "sales",
+          "areaServed": [
+            "GB",
+            "IE",
+            "ES"
+          ],
+          "availableLanguage": [
+            "English",
+            "Spanish"
+          ]
+        }
+      ],
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "certification",
+        "name": "BRCGS Food Safety Certified"
+      },
+      "knowsAbout": [
+        "Spanish Pork Wholesale",
+        "Jamón Ibérico",
+        "Spanish Chorizo",
+        "Young Bull Beef",
+        "OTM Beef",
+        "Spanish Suckling Pig (Cochinillo)",
+        "Pulled Meats",
+        "UK-EU Meat Import Customs Documentation",
+        "BRCGS Accredited Meat Distribution"
+      ],
+      "founder": {
+        "@id": "https://www.barcinomeats.co.uk/#pedro-perez"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/pedro-perez-sanz-67b6a815/"
+      ],
+      "hasOfferCatalog": {
+        "@id": "https://www.barcinomeats.co.uk/#catalog"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.barcinomeats.co.uk/#pedro-perez",
+      "name": "Pedro Pérez",
+      "jobTitle": "Managing Director",
+      "email": "pedro@barcinomeats.co.uk",
+      "worksFor": {
+        "@id": "https://www.barcinomeats.co.uk/#organization"
+      },
+      "memberOf": {
+        "@type": "Organization",
+        "name": "The Worshipful Company of Butchers"
+      },
       "sameAs": [
         "https://www.linkedin.com/in/pedro-perez-sanz-67b6a815/"
       ]
+    },
+    {
+      "@type": "Service",
+      "name": "International Meat Distribution & Customs Clearance (Spain to UK & Ireland)",
+      "provider": {
+        "@id": "https://www.barcinomeats.co.uk/#organization"
+      },
+      "areaServed": [
+        "United Kingdom",
+        "Ireland"
+      ],
+      "description": "End-to-end wholesale meat distribution from one pallet to one-hundred trucks, including all UK-EU import and customs documentation."
+    },
+    {
+      "@type": "Service",
+      "name": "Custom Butchery Cuts & Professional Sourcing Advice",
+      "provider": {
+        "@id": "https://www.barcinomeats.co.uk/#organization"
+      },
+      "areaServed": [
+        "United Kingdom",
+        "Ireland"
+      ],
+      "description": "Tailored fresh and frozen meat cuts and market insights for retail, foodservice, wholesalers and meat manufacturers."
+    },
+    {
+      "@type": "OfferCatalog",
+      "@id": "https://www.barcinomeats.co.uk/#catalog",
+      "name": "Barcino Meats Wholesale Product Catalogue",
+      "itemListElement": [
+        {
+          "@type": "OfferCatalog",
+          "name": "Pork",
+          "description": "Freshly butchered and frozen Spanish & European pork cuts sourced from accredited suppliers.",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Belly Bone in Rind On (Panceta con Hueso y Piel)",
+                "category": "Pork",
+                "description": "Bone-in pork belly with skin on · Fresh & Frozen",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/pork/01_bellybone/bellyBoneRindOn.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Boneless Collar (Aguja sin Hueso)",
+                "category": "Pork",
+                "description": "Trimmed boneless pork collar · Fresh & Frozen",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/pork/02_boneless/bonelesscollar.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Boneless Pork Belly Without Skin (Panceta sin Hueso ni Piel)",
+                "category": "Pork",
+                "description": "Rindless, boneless pork belly cut · Fresh & Frozen",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/pork/03_bonelessPorkBellyWithoutSkin/bonelessPorkBellyWithoutSkin-1.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Slipper / Boomerang (Corte de Jamón / Boomerang)",
+                "category": "Pork",
+                "description": "Specialty pork cut trimmed to specification",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/pork/04_boomerang/boomerang.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Ham 4D Tunnel Boned With Fat Cover (Jamón 4D Deshuesado con Grasa)",
+                "category": "Pork",
+                "description": "4D tunnel-boned pork leg with external fat cover",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/pork/05_ham4d/ham4dtunnelbonedwithfatcover-1.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Horse Shoe (Jamón Herradura)",
+                "category": "Pork",
+                "description": "Horseshoe gammon / pork leg cut · Export grade",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/pork/06_horseshoe/horseshoe-1.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Loin Rindless (Lomo Deshuesado sin Piel)",
+                "category": "Pork",
+                "description": "Boneless, skinless pork loin primal cut",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/pork/07_loinRindless/loinrindless-1.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "3D Shoulder, Boneless With Fat (Paleta 3D sin Hueso y Grasa)",
+                "category": "Pork",
+                "description": "Pork shoulder cut with fat cover · Fresh & Frozen",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/pork/08_pala4d/bone-inPorkShoulderWithFat-1.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Ham 4D Tunnel Boned Rindless (Jamón 4D Túnel sin Piel)",
+                "category": "Pork",
+                "description": "4D tunnel-boned rindless pork leg · Fresh & Frozen",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/pork/10_porkLoinWithoutskin/porkLoinWithoutSkin-1.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Pork Neck (Cuello / Aguja de Cerdo)",
+                "category": "Pork",
+                "description": "Well-marbled pork neck primal cut",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/pork/12_porkneck/porkneck.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Rind On Back (Back con Piel)",
+                "category": "Pork",
+                "description": "Pork back cut with skin on · Export quality",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/pork/13_rindOnBack/rindOnBack-1.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Skinless Back (Back sin Piel)",
+                "category": "Pork",
+                "description": "Trimmed rindless pork back cut",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/pork/14_skinless%20back/skinless-back_1.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Tenderloin (Solomillo)",
+                "category": "Pork",
+                "description": "Whole trimmed pork tenderloin fillet",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/pork/15_tenderloin/tenderloin-2.jpg"
+              }
+            }
+          ]
+        },
+        {
+          "@type": "OfferCatalog",
+          "name": "Young Bull",
+          "description": "Premium young bull cuts selected for consistent marbling, tenderness and wholesale grading.",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Ribeye / Cube Roll (Lomo Alto)",
+                "category": "Young Bull",
+                "description": "Premium young bull ribeye selected for exceptional marbling and tenderness · Fresh & Frozen",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/young-bull/young-bull-ribeye-1.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Knuckle / Thick Flank (Babilla)",
+                "category": "Young Bull",
+                "description": "Lean, boneless young bull knuckle trimmed to premium wholesale grade · Fresh & Frozen",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/young-bull/young-bull-knuckle.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Striploin / Sirloin (Lomo Bajo)",
+                "category": "Young Bull",
+                "description": "Prime young bull striploin with consistent fat cover and balanced marbling · Fresh & Frozen",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/young-bull/young-bull-striploin-1.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Chuck / Neck Roll (Aguja)",
+                "category": "Young Bull",
+                "description": "Flavorful boneless young bull chuck cut ideal for braising and roasting · Fresh & Frozen",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/young-bull/young-bull-chuck-1.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Brisket Point End (Pecho)",
+                "category": "Young Bull",
+                "description": "Point end beef brisket with natural fat cover for smoking and slow roasting · Fresh & Frozen",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/young-bull/young-bull-brisket-point-end.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Heel Muscle / Shank (Morcillo / Jarrete)",
+                "category": "Young Bull",
+                "description": "Gelatin-rich young bull shank cut perfect for traditional stews and braises · Fresh & Frozen",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/young-bull/young-bull-heel-muscle.jpg"
+              }
+            }
+          ]
+        },
+        {
+          "@type": "OfferCatalog",
+          "name": "Turkey",
+          "description": "Year-round supply of whole and portioned premium turkey from trusted partner farms."
+        },
+        {
+          "@type": "OfferCatalog",
+          "name": "Mutton",
+          "description": "High-welfare ovine and mutton cuts tailored for manufacturing, wholesale and foodservice."
+        },
+        {
+          "@type": "OfferCatalog",
+          "name": "OTM Beef",
+          "description": "Over Thirty Months (OTM) beef cuts, traditional primals and custom processing grades.",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Topside / Inside Round (Tapa)",
+                "category": "OTM Beef",
+                "description": "Lean, boneless OTM beef topside primal cut · Fresh & Frozen",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/otm-beef/7%20-%20Tapa.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Knuckle / Thick Flank (Babilla)",
+                "category": "OTM Beef",
+                "description": "Well-trimmed boneless OTM beef knuckle · Fresh & Frozen",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/otm-beef/8%20-%20Babilla.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Rump with Cap & Tail (Cadera)",
+                "category": "OTM Beef",
+                "description": "Full beef rump primal with cap and tail · Export grade",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/otm-beef/9%20-%20Cadera%20con%20rabillo%20y%20tapilla.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Outside Flat (Contra sin Redondo)",
+                "category": "OTM Beef",
+                "description": "Boneless OTM beef silverside flat primal · Fresh & Frozen",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/otm-beef/19%20-%20Contra%20sin%20redondo.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Boneless Loin 3 Ribs (Lomo sin Hueso)",
+                "category": "OTM Beef",
+                "description": "Carefully marbled boneless beef striploin cut · Fresh & Frozen",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/otm-beef/31%20-%20Lomo%20sin%20hueso%203%20costillas.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Entrecôte / Ribeye (Entrecot)",
+                "category": "OTM Beef",
+                "description": "Selected tender beef ribeye primal cut · Fresh & Frozen",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/otm-beef/33%20-%20Entrecot.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Chuck / Neck (Aguja)",
+                "category": "OTM Beef",
+                "description": "Flavorful boneless beef chuck roll cut for roasting and manufacturing",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/otm-beef/45%20-%20Aguja.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Beef Chuck",
+                "category": "OTM Beef",
+                "description": "Boneless OTM beef chuck primal cut · Fresh & Frozen",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/otm-beef/beefChuck.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Brisket (Pecho)",
+                "category": "OTM Beef",
+                "description": "Deep-flavored beef brisket primal for smoking, curing and slow cooking",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/otm-beef/50%20-%20Pecho.jpg"
+              }
+            }
+          ]
+        },
+        {
+          "@type": "OfferCatalog",
+          "name": "Pulled Meats",
+          "description": "Slow-cooked pulled meat selections prepared for retail, hospitality and food manufacturing.",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Slow-Cooked Pulled Pork (Cerdo Deshilachado)",
+                "category": "Pulled Meats",
+                "description": "Tender, slow-cooked shredded pork for burgers, tacos & catering · Manufacturer: Intermeat",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/intermeat/pulled-pork.jpg",
+                "manufacturer": {
+                  "@type": "Organization",
+                  "name": "Intermeat"
+                }
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Slow-Cooked Pulled Chicken (Pollo Deshilachado)",
+                "category": "Pulled Meats",
+                "description": "Slow-cooked seasoned shredded chicken breast & thigh for foodservice · Manufacturer: Intermeat",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/intermeat/pulled-chicken.jpg",
+                "manufacturer": {
+                  "@type": "Organization",
+                  "name": "Intermeat"
+                }
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Chicken Kebab Slices (Kebab de Pollo)",
+                "category": "Pulled Meats",
+                "description": "Roasted and seasoned sliced chicken kebab meat for wraps & street food · Manufacturer: Intermeat",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/intermeat/chicken-kebab.jpg",
+                "manufacturer": {
+                  "@type": "Organization",
+                  "name": "Intermeat"
+                }
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Pepperoni Slices (Pepperoni / Embutido Curado)",
+                "category": "Pulled Meats",
+                "description": "Cured and spiced pork pepperoni slices for pizza, foodservice and retail · Manufacturer: Intermeat",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/intermeat/pepperoni.jpg",
+                "manufacturer": {
+                  "@type": "Organization",
+                  "name": "Intermeat"
+                }
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Minced Beef (Carne Picada de Vacuno)",
+                "category": "Pulled Meats",
+                "description": "Premium minced beef prepared to specification · Fresh & Frozen wholesale · Manufacturer: Intermeat",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/intermeat/mince-beef.jpg",
+                "manufacturer": {
+                  "@type": "Organization",
+                  "name": "Intermeat"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@type": "OfferCatalog",
+          "name": "Piglets",
+          "description": "Authentic Spanish suckling piglets (cochinillo) available whole or portioned.",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Whole Suckling Pig (Cochinillo Entero)",
+                "category": "Piglets",
+                "description": "Authentic whole Spanish suckling pig · Fresh & Vacuum Packed",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/piglets/Fresco/suckling-pig-whole-fresh.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Suckling Pig Forequarter (Cuarto Delantero)",
+                "category": "Piglets",
+                "description": "Fresh portioned suckling pig forequarter · Ready for oven roasting",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/piglets/Fresco/suckling-pig-forequarter-fresh.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Suckling Pig Rack / Ribs (Carré)",
+                "category": "Piglets",
+                "description": "Tender suckling pig rack rib primal · Vacuum packed",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/piglets/Fresco/suckling-pig-rack-packed-1.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Suckling Pig Hind Shanks (Jamoncitos)",
+                "category": "Piglets",
+                "description": "Fresh portioned suckling pig hind shanks / mini hams",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/piglets/Fresco/suckling-pig-hind-shanks-fresh.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Suckling Pig Shoulders (Paletillas)",
+                "category": "Piglets",
+                "description": "Fresh whole suckling pig shoulders trimmed for gourmet presentation",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/piglets/Fresco/suckling-pig-shoulders-fresh.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Suckling Pig Mask (Careta)",
+                "category": "Piglets",
+                "description": "Cleaned fresh suckling pig mask / head cut for traditional recipes",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/piglets/Fresco/suckling-pig-mask-fresh.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Pre-Roasted Whole Suckling Pig (Cochinillo Asado Entero)",
+                "category": "Piglets",
+                "description": "Slow pre-roasted authentic suckling pig · Crispy skin in 50 minutes",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/piglets/Preasado/Packaging/suckling-pig-whole-roasted-pack.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Pre-Roasted Half Suckling Pig (Medio Cochinillo Asado)",
+                "category": "Piglets",
+                "description": "Slow-cooked half suckling pig in natural juices · 5 servings",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/piglets/Preasado/Packaging/suckling-pig-half-roasted-pack.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Pre-Roasted Suckling Pig Quarter (Cuarto Asado)",
+                "category": "Piglets",
+                "description": "Pre-roasted suckling pig quarter cut · Crispy & juicy in 30 minutes",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/piglets/Preasado/Packaging/suckling-pig-quarter-roasted-pack.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Pre-Roasted Suckling Pig Shank (Jamoncito Asado)",
+                "category": "Piglets",
+                "description": "Individual pre-roasted suckling pig portion · Ready in oven or air fryer",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/piglets/Preasado/Packaging/suckling-pig-shank-roasted-pack.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Pre-Roasted Boneless Suckling Pig Rôti (Roti Asado)",
+                "category": "Piglets",
+                "description": "100% boneless rolled suckling pig rôti · Easy slicing & consistent portions",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/piglets/Preasado/Packaging/suckling-pig-roti-roasted-pack-1.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Pre-Roasted Suckling Pig Cochifrito (Cochifrito Asado)",
+                "category": "Piglets",
+                "description": "Hand-cut suckling pig bites · Ultra-crispy tapas ready in 5 minutes",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/piglets/Preasado/Packaging/suckling-pig-cochifrito-pack.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Pre-Roasted Suckling Pig Chips (Chips de Cochinillo)",
+                "category": "Piglets",
+                "description": "Gourmet crispy suckling pig crackling chips for appetizers & snacking",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/piglets/Preasado/Packaging/suckling-pig-chips-pack.jpg"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Suckling Pig Roast ¡Al Momento! (Lata)",
+                "category": "Piglets",
+                "description": "Ambient shelf-stable gourmet suckling pig confit roast in a can",
+                "image": "https://www.barcinomeats.co.uk/assets/img/products/piglets/Preasado/Packaging/suckling-pig-roast-can-pack.jpg"
+              }
+            }
+          ]
+        },
+        {
+          "@type": "OfferCatalog",
+          "name": "Cooked Ribs",
+          "description": "Tender, slow-cooked ribs prepared to specification for quick finishing and consistent quality."
+        }
+      ]
+    },
+    {
+      "@type": "NewsArticle",
+      "headline": "A Great Honour and Privilege: Joining The Worshipful Company of Butchers",
+      "description": "I am delighted and honoured to share that I have been accepted as a member of The Worshipful Company of Butchers in London.",
+      "articleBody": "I am delighted and honoured to share that I have been accepted as a member of The Worshipful Company of Butchers in London.\n\nJoining such a historic institution, with centuries of tradition and a strong connection to the meat and food industry, is a great privilege for me both personally and professionally.\n\nI would like to express my sincere thanks to everyone who has supported and encouraged me throughout this process, especially Paul, Miles and Carla, for their kindness, guidance and assistance.\n\nI look forward to becoming part of this distinguished community, contributing to its traditions and values, and building new relationships with fellow members.\n\nA very special moment and a great honour.\n\nThank you, The Worshipful Company of Butchers, for this opportunity.",
+      "datePublished": "2026-09-06",
+      "image": "https://www.barcinomeats.co.uk/noticias/noticia_06_09_2026/cabecera.webp",
+      "author": {
+        "@id": "https://www.barcinomeats.co.uk/#pedro-perez"
+      },
+      "publisher": {
+        "@id": "https://www.barcinomeats.co.uk/#organization"
+      },
+      "mainEntityOfPage": "https://www.barcinomeats.co.uk/#news"
     }
+  ]
+}
     </script>
 
-    <!-- Favicon -->
+    <meta name="theme-color" content="#77143c">
+    <meta name="msvalidate.01" content="DC556B32BB523278A4C422393CC0DF21">
+    <link rel="alternate" type="text/markdown" href="/llms.txt">
+
+    <!-- Favicon & App Icons -->
     <link rel="icon" href="assets/img/brand/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/img/brand/apple-touch-icon.png">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -56,10 +763,14 @@
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
 
     <!-- Line Awesome CDN Icons -->
+    <link rel="preconnect" href="https://maxst.icons8.com" crossorigin>
     <link rel="stylesheet" href="https://maxst.icons8.com/vue-static/landings/line-awesome/line-awesome/1.3.0/css/line-awesome.min.css">
 
+    <!-- Preload Hero LCP Image -->
+    <link rel="preload" as="image" href="assets/img/brand/banner-img10.webp" fetchpriority="high">
+
     <!-- Modern Rebuilt Stylesheet -->
-    <link rel="stylesheet" href="assets/css/styles.css?v=20261214-1">
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261216-1">
 </head>
 
 <body>
@@ -93,7 +804,6 @@
         <div class="side-drawer-footer">
             <div class="social-links">
                 <a href="https://www.linkedin.com/in/pedro-perez-sanz-67b6a815/" target="_blank" rel="noopener"><i class="lab la-linkedin-in"></i></a>
-                <a href="https://instagram.com" target="_blank" rel="noopener"><i class="lab la-instagram"></i></a>
             </div>
             <p>&copy; Barcino Meats LTD</p>
         </div>
@@ -110,13 +820,12 @@
 
             <div class="brand-logo">
                 <a href="#home">
-                    <img src="assets/img/brand/logo-light_P175_2.png" alt="Barcino Meats Logo">
+                    <img src="assets/img/brand/logo-light_P175_2.png" alt="Barcino Meats Logo" width="685" height="451">
                 </a>
             </div>
 
             <div class="social-links">
                 <a href="https://www.linkedin.com/in/pedro-perez-sanz-67b6a815/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="lab la-linkedin-in"></i></a>
-                <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="lab la-instagram"></i></a>
             </div>
         </div>
 
@@ -130,10 +839,11 @@
     </header>
     <!-- End Header -->
 
+    <main id="main-content">
     <!-- Start Hero Banner -->
     <section class="hero-banner" id="home-banner">
         <div class="container">
-            <div class="hero-content" data-animate>
+            <div class="hero-content">
                 <h1>Barcino Meats</h1>
                 <h2>Importing and delivering<br>Spain's finest meats<br>throughout the UK and Ireland.</h2>
                 <a href="#about" class="btn-outline-gold">Meet Us</a>
@@ -160,7 +870,7 @@
                 </div>
 
                 <div class="about-badge" data-animate>
-                    <img src="assets/img/brand/BRCGS2.svg" alt="BRC Global Standard Certified">
+                    <img src="assets/img/brand/BRCGS2.svg" alt="BRC Global Standard Certified" width="128" height="96" loading="lazy" decoding="async">
                 </div>
             </div>
 
@@ -199,14 +909,14 @@
         <div class="container">
             <div class="section-header" data-animate>
                 <span class="sub-heading">Personal commitment and industry expertise at your service</span>
-                <h3 class="main-heading">Who We Are</h3>
+                <h2 class="main-heading">Who We Are</h2>
             </div>
 
             <div class="team-grid single-member">
                 <!-- Member 1 -->
                 <div class="team-card" data-animate>
                     <div class="team-img">
-                        <img src="assets/img/team/retratoweb.png" alt="Pedro Pérez">
+                        <img src="assets/img/team/retratoweb.webp" alt="Pedro Pérez, Managing Director at Barcino Meats" width="800" height="1200" loading="lazy" decoding="async">
                     </div>
                     <div class="team-info">
                         <h3>Pedro Pérez</h3>
@@ -235,10 +945,655 @@
             </div>
 
             <!-- Category Filter Bar -->
-            <div class="products-categories" id="productsCategories" role="group" aria-label="Product categories" data-animate></div>
+            <div class="products-categories" id="productsCategories" role="group" aria-label="Product categories" data-animate>
+                <button type="button" class="category-pill active" data-category="pork" aria-pressed="true">
+                    <span class="category-pill-label">Pork</span>
+                    <span class="category-pill-count">13</span>
+                </button>
+                <button type="button" class="category-pill" data-category="young-bull" aria-pressed="false">
+                    <span class="category-pill-label">Young Bull</span>
+                    <span class="category-pill-count">6</span>
+                </button>
+                <button type="button" class="category-pill" data-category="turkey" aria-pressed="false">
+                    <span class="category-pill-label">Turkey</span>
+                    
+                </button>
+                <button type="button" class="category-pill" data-category="mutton" aria-pressed="false">
+                    <span class="category-pill-label">Mutton</span>
+                    
+                </button>
+                <button type="button" class="category-pill" data-category="otm-beef" aria-pressed="false">
+                    <span class="category-pill-label">OTM Beef</span>
+                    <span class="category-pill-count">9</span>
+                </button>
+                <button type="button" class="category-pill" data-category="pulled-meats" aria-pressed="false">
+                    <span class="category-pill-label">Pulled Meats</span>
+                    <span class="category-pill-count">5</span>
+                </button>
+                <button type="button" class="category-pill" data-category="piglets" aria-pressed="false">
+                    <span class="category-pill-label">Piglets</span>
+                    <span class="category-pill-count">14</span>
+                </button>
+                <button type="button" class="category-pill" data-category="cooked-ribs" aria-pressed="false">
+                    <span class="category-pill-label">Cooked Ribs</span>
+                    
+                </button>
+            </div>
 
             <!-- Dynamic Grid injected via products-data.js -->
-            <div class="products-grid" id="productsGrid"></div>
+            <div class="products-grid" id="productsGrid">
+                <button type="button" class="product-item" data-index="0" data-category="pork">
+                    <div class="product-thumb">
+                        <img src="assets/img/products/pork/01_bellybone/bellyBoneRindOn.jpg" alt="Belly Bone in Rind On (Panceta con Hueso y Piel)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            6 photos
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Belly Bone in Rind On (Panceta con Hueso y Piel)</h3>
+                        <p class="product-desc">Bone-in pork belly with skin on · Fresh & Frozen</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="1" data-category="pork">
+                    <div class="product-thumb">
+                        <img src="assets/img/products/pork/02_boneless/bonelesscollar.jpg" alt="Boneless Collar (Aguja sin Hueso)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            3 photos
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Boneless Collar (Aguja sin Hueso)</h3>
+                        <p class="product-desc">Trimmed boneless pork collar · Fresh & Frozen</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="2" data-category="pork">
+                    <div class="product-thumb">
+                        <img src="assets/img/products/pork/03_bonelessPorkBellyWithoutSkin/bonelessPorkBellyWithoutSkin-1.jpg" alt="Boneless Pork Belly Without Skin (Panceta sin Hueso ni Piel)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            3 photos
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Boneless Pork Belly Without Skin (Panceta sin Hueso ni Piel)</h3>
+                        <p class="product-desc">Rindless, boneless pork belly cut · Fresh & Frozen</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="3" data-category="pork">
+                    <div class="product-thumb">
+                        <img src="assets/img/products/pork/04_boomerang/boomerang.jpg" alt="Slipper / Boomerang (Corte de Jamón / Boomerang)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            2 photos
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Slipper / Boomerang (Corte de Jamón / Boomerang)</h3>
+                        <p class="product-desc">Specialty pork cut trimmed to specification</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="4" data-category="pork">
+                    <div class="product-thumb">
+                        <img src="assets/img/products/pork/05_ham4d/ham4dtunnelbonedwithfatcover-1.jpg" alt="Ham 4D Tunnel Boned With Fat Cover (Jamón 4D Deshuesado con Grasa)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            3 photos
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Ham 4D Tunnel Boned With Fat Cover (Jamón 4D Deshuesado con Grasa)</h3>
+                        <p class="product-desc">4D tunnel-boned pork leg with external fat cover</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="5" data-category="pork">
+                    <div class="product-thumb">
+                        <img src="assets/img/products/pork/06_horseshoe/horseshoe-1.jpg" alt="Horse Shoe (Jamón Herradura)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            3 photos
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Horse Shoe (Jamón Herradura)</h3>
+                        <p class="product-desc">Horseshoe gammon / pork leg cut · Export grade</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="6" data-category="pork">
+                    <div class="product-thumb">
+                        <img src="assets/img/products/pork/07_loinRindless/loinrindless-1.jpg" alt="Loin Rindless (Lomo Deshuesado sin Piel)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            3 photos
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Loin Rindless (Lomo Deshuesado sin Piel)</h3>
+                        <p class="product-desc">Boneless, skinless pork loin primal cut</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="7" data-category="pork">
+                    <div class="product-thumb">
+                        <img src="assets/img/products/pork/08_pala4d/bone-inPorkShoulderWithFat-1.jpg" alt="3D Shoulder, Boneless With Fat (Paleta 3D sin Hueso y Grasa)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            3 photos
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">3D Shoulder, Boneless With Fat (Paleta 3D sin Hueso y Grasa)</h3>
+                        <p class="product-desc">Pork shoulder cut with fat cover · Fresh & Frozen</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="8" data-category="pork">
+                    <div class="product-thumb">
+                        <img src="assets/img/products/pork/10_porkLoinWithoutskin/porkLoinWithoutSkin-1.jpg" alt="Ham 4D Tunnel Boned Rindless (Jamón 4D Túnel sin Piel)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            6 photos
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Ham 4D Tunnel Boned Rindless (Jamón 4D Túnel sin Piel)</h3>
+                        <p class="product-desc">4D tunnel-boned rindless pork leg · Fresh & Frozen</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="9" data-category="pork">
+                    <div class="product-thumb">
+                        <img src="assets/img/products/pork/12_porkneck/porkneck.jpg" alt="Pork Neck (Cuello / Aguja de Cerdo)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            2 photos
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Pork Neck (Cuello / Aguja de Cerdo)</h3>
+                        <p class="product-desc">Well-marbled pork neck primal cut</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="10" data-category="pork">
+                    <div class="product-thumb">
+                        <img src="assets/img/products/pork/13_rindOnBack/rindOnBack-1.jpg" alt="Rind On Back (Back con Piel)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            3 photos
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Rind On Back (Back con Piel)</h3>
+                        <p class="product-desc">Pork back cut with skin on · Export quality</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="11" data-category="pork">
+                    <div class="product-thumb">
+                        <img src="assets/img/products/pork/14_skinless back/skinless-back_1.jpg" alt="Skinless Back (Back sin Piel)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            3 photos
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Skinless Back (Back sin Piel)</h3>
+                        <p class="product-desc">Trimmed rindless pork back cut</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="12" data-category="pork">
+                    <div class="product-thumb">
+                        <img src="assets/img/products/pork/15_tenderloin/tenderloin-2.jpg" alt="Tenderloin (Solomillo)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            3 photos
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Tenderloin (Solomillo)</h3>
+                        <p class="product-desc">Whole trimmed pork tenderloin fillet</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="13" data-category="young-bull" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/young-bull/young-bull-ribeye-1.jpg" alt="Ribeye / Cube Roll (Lomo Alto)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            4 photos
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Ribeye / Cube Roll (Lomo Alto)</h3>
+                        <p class="product-desc">Premium young bull ribeye selected for exceptional marbling and tenderness · Fresh & Frozen</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="14" data-category="young-bull" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/young-bull/young-bull-knuckle.jpg" alt="Knuckle / Thick Flank (Babilla)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            1 photo
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Knuckle / Thick Flank (Babilla)</h3>
+                        <p class="product-desc">Lean, boneless young bull knuckle trimmed to premium wholesale grade · Fresh & Frozen</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="15" data-category="young-bull" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/young-bull/young-bull-striploin-1.jpg" alt="Striploin / Sirloin (Lomo Bajo)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            2 photos
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Striploin / Sirloin (Lomo Bajo)</h3>
+                        <p class="product-desc">Prime young bull striploin with consistent fat cover and balanced marbling · Fresh & Frozen</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="16" data-category="young-bull" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/young-bull/young-bull-chuck-1.jpg" alt="Chuck / Neck Roll (Aguja)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            2 photos
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Chuck / Neck Roll (Aguja)</h3>
+                        <p class="product-desc">Flavorful boneless young bull chuck cut ideal for braising and roasting · Fresh & Frozen</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="17" data-category="young-bull" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/young-bull/young-bull-brisket-point-end.jpg" alt="Brisket Point End (Pecho)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            1 photo
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Brisket Point End (Pecho)</h3>
+                        <p class="product-desc">Point end beef brisket with natural fat cover for smoking and slow roasting · Fresh & Frozen</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="18" data-category="young-bull" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/young-bull/young-bull-heel-muscle.jpg" alt="Heel Muscle / Shank (Morcillo / Jarrete)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            1 photo
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Heel Muscle / Shank (Morcillo / Jarrete)</h3>
+                        <p class="product-desc">Gelatin-rich young bull shank cut perfect for traditional stews and braises · Fresh & Frozen</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="19" data-category="otm-beef" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/otm-beef/7 - Tapa.jpg" alt="Topside / Inside Round (Tapa)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            3 photos
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Topside / Inside Round (Tapa)</h3>
+                        <p class="product-desc">Lean, boneless OTM beef topside primal cut · Fresh & Frozen</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="20" data-category="otm-beef" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/otm-beef/8 - Babilla.jpg" alt="Knuckle / Thick Flank (Babilla)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            1 photo
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Knuckle / Thick Flank (Babilla)</h3>
+                        <p class="product-desc">Well-trimmed boneless OTM beef knuckle · Fresh & Frozen</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="21" data-category="otm-beef" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/otm-beef/9 - Cadera con rabillo y tapilla.jpg" alt="Rump with Cap &amp; Tail (Cadera)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            1 photo
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Rump with Cap &amp; Tail (Cadera)</h3>
+                        <p class="product-desc">Full beef rump primal with cap and tail · Export grade</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="22" data-category="otm-beef" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/otm-beef/19 - Contra sin redondo.jpg" alt="Outside Flat (Contra sin Redondo)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            1 photo
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Outside Flat (Contra sin Redondo)</h3>
+                        <p class="product-desc">Boneless OTM beef silverside flat primal · Fresh & Frozen</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="23" data-category="otm-beef" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/otm-beef/31 - Lomo sin hueso 3 costillas.jpg" alt="Boneless Loin 3 Ribs (Lomo sin Hueso)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            1 photo
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Boneless Loin 3 Ribs (Lomo sin Hueso)</h3>
+                        <p class="product-desc">Carefully marbled boneless beef striploin cut · Fresh & Frozen</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="24" data-category="otm-beef" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/otm-beef/33 - Entrecot.jpg" alt="Entrecôte / Ribeye (Entrecot)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            1 photo
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Entrecôte / Ribeye (Entrecot)</h3>
+                        <p class="product-desc">Selected tender beef ribeye primal cut · Fresh & Frozen</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="25" data-category="otm-beef" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/otm-beef/45 - Aguja.jpg" alt="Chuck / Neck (Aguja)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            1 photo
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Chuck / Neck (Aguja)</h3>
+                        <p class="product-desc">Flavorful boneless beef chuck roll cut for roasting and manufacturing</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="26" data-category="otm-beef" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/otm-beef/beefChuck.jpg" alt="Beef Chuck" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            1 photo
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Beef Chuck</h3>
+                        <p class="product-desc">Boneless OTM beef chuck primal cut · Fresh & Frozen</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="27" data-category="otm-beef" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/otm-beef/50 - Pecho.jpg" alt="Brisket (Pecho)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            1 photo
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Brisket (Pecho)</h3>
+                        <p class="product-desc">Deep-flavored beef brisket primal for smoking, curing and slow cooking</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="28" data-category="piglets" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/piglets/Fresco/suckling-pig-whole-fresh.jpg" alt="Whole Suckling Pig (Cochinillo Entero)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            2 photos
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Whole Suckling Pig (Cochinillo Entero)</h3>
+                        <p class="product-desc">Authentic whole Spanish suckling pig · Fresh & Vacuum Packed</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="29" data-category="piglets" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/piglets/Fresco/suckling-pig-forequarter-fresh.jpg" alt="Suckling Pig Forequarter (Cuarto Delantero)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            3 photos
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Suckling Pig Forequarter (Cuarto Delantero)</h3>
+                        <p class="product-desc">Fresh portioned suckling pig forequarter · Ready for oven roasting</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="30" data-category="piglets" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/piglets/Fresco/suckling-pig-rack-packed-1.jpg" alt="Suckling Pig Rack / Ribs (Carré)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            2 photos
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Suckling Pig Rack / Ribs (Carré)</h3>
+                        <p class="product-desc">Tender suckling pig rack rib primal · Vacuum packed</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="31" data-category="piglets" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/piglets/Fresco/suckling-pig-hind-shanks-fresh.jpg" alt="Suckling Pig Hind Shanks (Jamoncitos)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            2 photos
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Suckling Pig Hind Shanks (Jamoncitos)</h3>
+                        <p class="product-desc">Fresh portioned suckling pig hind shanks / mini hams</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="32" data-category="piglets" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/piglets/Fresco/suckling-pig-shoulders-fresh.jpg" alt="Suckling Pig Shoulders (Paletillas)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            1 photo
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Suckling Pig Shoulders (Paletillas)</h3>
+                        <p class="product-desc">Fresh whole suckling pig shoulders trimmed for gourmet presentation</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="33" data-category="piglets" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/piglets/Fresco/suckling-pig-mask-fresh.jpg" alt="Suckling Pig Mask (Careta)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            1 photo
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Suckling Pig Mask (Careta)</h3>
+                        <p class="product-desc">Cleaned fresh suckling pig mask / head cut for traditional recipes</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="34" data-category="piglets" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/piglets/Preasado/Packaging/suckling-pig-whole-roasted-pack.jpg" alt="Pre-Roasted Whole Suckling Pig (Cochinillo Asado Entero)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            2 photos
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Pre-Roasted Whole Suckling Pig (Cochinillo Asado Entero)</h3>
+                        <p class="product-desc">Slow pre-roasted authentic suckling pig · Crispy skin in 50 minutes</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="35" data-category="piglets" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/piglets/Preasado/Packaging/suckling-pig-half-roasted-pack.jpg" alt="Pre-Roasted Half Suckling Pig (Medio Cochinillo Asado)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            2 photos
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Pre-Roasted Half Suckling Pig (Medio Cochinillo Asado)</h3>
+                        <p class="product-desc">Slow-cooked half suckling pig in natural juices · 5 servings</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="36" data-category="piglets" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/piglets/Preasado/Packaging/suckling-pig-quarter-roasted-pack.jpg" alt="Pre-Roasted Suckling Pig Quarter (Cuarto Asado)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            3 photos
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Pre-Roasted Suckling Pig Quarter (Cuarto Asado)</h3>
+                        <p class="product-desc">Pre-roasted suckling pig quarter cut · Crispy & juicy in 30 minutes</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="37" data-category="piglets" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/piglets/Preasado/Packaging/suckling-pig-shank-roasted-pack.jpg" alt="Pre-Roasted Suckling Pig Shank (Jamoncito Asado)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            2 photos
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Pre-Roasted Suckling Pig Shank (Jamoncito Asado)</h3>
+                        <p class="product-desc">Individual pre-roasted suckling pig portion · Ready in oven or air fryer</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="38" data-category="piglets" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/piglets/Preasado/Packaging/suckling-pig-roti-roasted-pack-1.jpg" alt="Pre-Roasted Boneless Suckling Pig Rôti (Roti Asado)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            5 photos
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Pre-Roasted Boneless Suckling Pig Rôti (Roti Asado)</h3>
+                        <p class="product-desc">100% boneless rolled suckling pig rôti · Easy slicing & consistent portions</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="39" data-category="piglets" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/piglets/Preasado/Packaging/suckling-pig-cochifrito-pack.jpg" alt="Pre-Roasted Suckling Pig Cochifrito (Cochifrito Asado)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            2 photos
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Pre-Roasted Suckling Pig Cochifrito (Cochifrito Asado)</h3>
+                        <p class="product-desc">Hand-cut suckling pig bites · Ultra-crispy tapas ready in 5 minutes</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="40" data-category="piglets" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/piglets/Preasado/Packaging/suckling-pig-chips-pack.jpg" alt="Pre-Roasted Suckling Pig Chips (Chips de Cochinillo)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            2 photos
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Pre-Roasted Suckling Pig Chips (Chips de Cochinillo)</h3>
+                        <p class="product-desc">Gourmet crispy suckling pig crackling chips for appetizers & snacking</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="41" data-category="piglets" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/piglets/Preasado/Packaging/suckling-pig-roast-can-pack.jpg" alt="Suckling Pig Roast ¡Al Momento! (Lata)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            2 photos
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Suckling Pig Roast ¡Al Momento! (Lata)</h3>
+                        <p class="product-desc">Ambient shelf-stable gourmet suckling pig confit roast in a can</p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="42" data-category="pulled-meats" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/intermeat/pulled-pork.jpg" alt="Slow-Cooked Pulled Pork (Cerdo Deshilachado)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            1 photo
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Slow-Cooked Pulled Pork (Cerdo Deshilachado)</h3>
+                        <p class="product-desc">Tender, slow-cooked shredded pork for burgers, tacos & catering · Manufacturer: <b>Intermeat</b></p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="43" data-category="pulled-meats" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/intermeat/pulled-chicken.jpg" alt="Slow-Cooked Pulled Chicken (Pollo Deshilachado)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            1 photo
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Slow-Cooked Pulled Chicken (Pollo Deshilachado)</h3>
+                        <p class="product-desc">Slow-cooked seasoned shredded chicken breast & thigh for foodservice · Manufacturer: <b>Intermeat</b></p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="44" data-category="pulled-meats" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/intermeat/chicken-kebab.jpg" alt="Chicken Kebab Slices (Kebab de Pollo)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            1 photo
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Chicken Kebab Slices (Kebab de Pollo)</h3>
+                        <p class="product-desc">Roasted and seasoned sliced chicken kebab meat for wraps & street food · Manufacturer: <b>Intermeat</b></p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="45" data-category="pulled-meats" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/intermeat/pepperoni.jpg" alt="Pepperoni Slices (Pepperoni / Embutido Curado)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            1 photo
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Pepperoni Slices (Pepperoni / Embutido Curado)</h3>
+                        <p class="product-desc">Cured and spiced pork pepperoni slices for pizza, foodservice and retail · Manufacturer: <b>Intermeat</b></p>
+                    </div>
+                </button>
+                <button type="button" class="product-item" data-index="46" data-category="pulled-meats" hidden>
+                    <div class="product-thumb">
+                        <img src="assets/img/products/intermeat/mince-beef.jpg" alt="Minced Beef (Carne Picada de Vacuno)" loading="lazy" decoding="async">
+                        <span class="product-photo-badge">
+                            <i class="las la-search-plus" aria-hidden="true"></i>
+                            1 photo
+                        </span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Minced Beef (Carne Picada de Vacuno)</h3>
+                        <p class="product-desc">Premium minced beef prepared to specification · Fresh & Frozen wholesale · Manufacturer: <b>Intermeat</b></p>
+                    </div>
+                </button>
+            </div>
         </div>
     </section>
     <!-- End Products Section -->
@@ -252,7 +1607,23 @@
             </div>
 
             <!-- Dynamic News Grid -->
-            <div class="news-grid" id="newsGrid"></div>
+            <!-- NEWS_GRID_START -->
+            <div class="news-grid news-layout--single" id="newsGrid" data-count="1">
+                <article class="news-card news-card--featured">
+                    <div class="news-thumb" data-index="0">
+                        <img src="noticias/noticia_06_09_2026/cabecera.webp" alt="A Great Honour and Privilege: Joining The Worshipful Company of Butchers" loading="lazy" decoding="async">
+                    </div>
+            <!-- NEWS_GRID_END -->
+                    <div class="news-body">
+                        <div class="news-meta-row"><span class="news-date">06 Sep 2026</span><span class="news-badge-latest">Latest</span></div>
+                        <h3 class="news-title">A Great Honour and Privilege: Joining The Worshipful Company of Butchers</h3>
+                        <p class="news-excerpt">I am delighted and honoured to share that I have been accepted as a member of The Worshipful Company of Butchers in London.</p>
+                        <button type="button" class="btn-read-more" data-index="0">
+                            Read More <i class="las la-arrow-right" aria-hidden="true"></i>
+                        </button>
+                    </div>
+                </article>
+            </div>
         </div>
     </section>
     <!-- End News Section -->
@@ -270,12 +1641,12 @@
                     <div class="stat-item">
                         <i class="las la-handshake stat-icon"></i>
                         <div class="count counter-val" data-target="100" data-prefix="+">+100</div>
-                        <h5>Satisfied customers</h5>
+                        <h4>Satisfied customers</h4>
                     </div>
                     <div class="stat-item">
                         <i class="las la-globe stat-icon"></i>
                         <div class="count counter-val" data-target="3500">3500</div>
-                        <h5>Tasks Completed</h5>
+                        <h4>Tasks Completed</h4>
                     </div>
                 </div>
             </div>
@@ -315,7 +1686,7 @@
         <div class="container">
             <div class="section-header" data-animate>
                 <span class="sub-heading">Looking forward to hearing from you</span>
-                <h3 class="main-heading">Let’s Get In Touch</h3>
+                <h2 class="main-heading">Let’s Get In Touch</h2>
             </div>
 
             <div class="contact-form-wrapper" data-animate>
@@ -330,23 +1701,23 @@
                         </div>
 
                         <div class="form-group">
-                            <input class="form-control" type="text" placeholder="First Name:" required name="firstName" id="first_name">
+                            <input class="form-control" type="text" placeholder="First Name:" required name="firstName" id="first_name" aria-label="First Name">
                         </div>
 
                         <div class="form-group">
-                            <input class="form-control" type="text" placeholder="Last Name:" required name="lastName" id="last_name">
+                            <input class="form-control" type="text" placeholder="Last Name:" required name="lastName" id="last_name" aria-label="Last Name">
                         </div>
 
                         <div class="form-group">
-                            <input class="form-control" type="email" placeholder="Email:" required name="userEmail" id="email">
+                            <input class="form-control" type="email" placeholder="Email:" required name="userEmail" id="email" aria-label="Email">
                         </div>
 
                         <div class="form-group">
-                            <input class="form-control" type="tel" placeholder="Phone:" required name="userPhone" id="phone">
+                            <input class="form-control" type="tel" placeholder="Phone:" required name="userPhone" id="phone" aria-label="Phone">
                         </div>
 
                         <div class="form-group full-width">
-                            <textarea class="form-control" placeholder="Message" required name="userMessage" id="message"></textarea>
+                            <textarea class="form-control" placeholder="Message" required name="userMessage" id="message" aria-label="Message"></textarea>
                         </div>
 
                         <div class="form-group full-width" style="text-align: center;">
@@ -358,6 +1729,7 @@
         </div>
     </section>
     <!-- End Contact Form Section -->
+    </main>
 
     <!-- Start Footer -->
     <footer>
@@ -365,7 +1737,6 @@
             <div class="footer-social">
                 <a href="mailto:pedro@barcinomeats.co.uk" aria-label="Email"><i class="las la-envelope"></i></a>
                 <a href="https://www.linkedin.com/in/pedro-perez-sanz-67b6a815/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="lab la-linkedin-in"></i></a>
-                <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="lab la-instagram"></i></a>
             </div>
             <p class="footer-copy">&copy; Barcinomeats LTD. All rights reserved.</p>
         </div>
@@ -394,10 +1765,10 @@
     </div>
 
     <!-- News Article Reader Modal -->
-    <div class="modal-overlay" id="newsModal">
+    <div class="modal-overlay" id="newsModal" role="dialog" aria-modal="true" aria-labelledby="newsModalTitle">
         <div class="modal-content">
             <button class="modal-close" aria-label="Close modal">&times;</button>
-            <img src="" alt="" class="news-modal-img" id="newsModalImg">
+            <img alt="" class="news-modal-img" id="newsModalImg">
             <div class="news-modal-date" id="newsModalDate"></div>
             <h2 class="news-modal-title" id="newsModalTitle"></h2>
             <div class="news-modal-content" id="newsModalContent"></div>
@@ -405,8 +1776,8 @@
     </div>
 
     <!-- Scripts -->
-    <script src="assets/js/products-data.js?v=20261211-8"></script>
-    <script src="assets/js/app.js?v=20261214-1"></script>
+    <script src="assets/js/products-data.js?v=20261216-1" defer></script>
+    <script src="assets/js/app.js?v=20261216-1" defer></script>
 </body>
 
 </html>

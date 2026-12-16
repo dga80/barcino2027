@@ -224,12 +224,12 @@ const PRODUCTS = [
         category: "young-bull",
         title: "Ribeye / Cube Roll (Lomo Alto)",
         description: "Premium young bull ribeye selected for exceptional marbling and tenderness · Fresh & Frozen",
-        thumb: "assets/img/products/young-bull/RIBEYE_4.jpg",
+        thumb: "assets/img/products/young-bull/young-bull-ribeye-1.jpg",
         gallery: [
-            "assets/img/products/young-bull/RIBEYE_4.jpg",
-            "assets/img/products/young-bull/WhatsApp Image 2026-10-01 at 16.56.14 (3) - copia.jpg",
-            "assets/img/products/young-bull/WhatsApp Image 2026-10-01 at 16.56.15 - copia.jpg",
-            "assets/img/products/young-bull/WhatsApp Image 2026-10-01 at 16.56.14 (2) - copia.jpg"
+            "assets/img/products/young-bull/young-bull-ribeye-1.jpg",
+            "assets/img/products/young-bull/young-bull-ribeye-2.jpg",
+            "assets/img/products/young-bull/young-bull-ribeye-3.jpg",
+            "assets/img/products/young-bull/young-bull-ribeye-4.jpg"
         ]
     },
     {
@@ -237,9 +237,9 @@ const PRODUCTS = [
         category: "young-bull",
         title: "Knuckle / Thick Flank (Babilla)",
         description: "Lean, boneless young bull knuckle trimmed to premium wholesale grade · Fresh & Frozen",
-        thumb: "assets/img/products/young-bull/KNUCKLE.jpg",
+        thumb: "assets/img/products/young-bull/young-bull-knuckle.jpg",
         gallery: [
-            "assets/img/products/young-bull/KNUCKLE.jpg"
+            "assets/img/products/young-bull/young-bull-knuckle.jpg"
         ]
     },
     {
@@ -247,10 +247,10 @@ const PRODUCTS = [
         category: "young-bull",
         title: "Striploin / Sirloin (Lomo Bajo)",
         description: "Prime young bull striploin with consistent fat cover and balanced marbling · Fresh & Frozen",
-        thumb: "assets/img/products/young-bull/WhatsApp Image 2026-10-01 at 16.56.13.jpg",
+        thumb: "assets/img/products/young-bull/young-bull-striploin-1.jpg",
         gallery: [
-            "assets/img/products/young-bull/WhatsApp Image 2026-10-01 at 16.56.13.jpg",
-            "assets/img/products/young-bull/WhatsApp Image 2026-10-01 at 16.56.14 - copia.jpg"
+            "assets/img/products/young-bull/young-bull-striploin-1.jpg",
+            "assets/img/products/young-bull/young-bull-striploin-2.jpg"
         ]
     },
     {
@@ -258,10 +258,10 @@ const PRODUCTS = [
         category: "young-bull",
         title: "Chuck / Neck Roll (Aguja)",
         description: "Flavorful boneless young bull chuck cut ideal for braising and roasting · Fresh & Frozen",
-        thumb: "assets/img/products/young-bull/CHUCK 6.8 KG - 2_horizontal_cw.jpg",
+        thumb: "assets/img/products/young-bull/young-bull-chuck-1.jpg",
         gallery: [
-            "assets/img/products/young-bull/CHUCK 6.8 KG - 2_horizontal_cw.jpg",
-            "assets/img/products/young-bull/CHUCK 6.8 KG - 2.jpg"
+            "assets/img/products/young-bull/young-bull-chuck-1.jpg",
+            "assets/img/products/young-bull/young-bull-chuck-2.jpg"
         ]
     },
     {
@@ -269,9 +269,9 @@ const PRODUCTS = [
         category: "young-bull",
         title: "Brisket Point End (Pecho)",
         description: "Point end beef brisket with natural fat cover for smoking and slow roasting · Fresh & Frozen",
-        thumb: "assets/img/products/young-bull/BRISKET POINT END - 2.jpg",
+        thumb: "assets/img/products/young-bull/young-bull-brisket-point-end.jpg",
         gallery: [
-            "assets/img/products/young-bull/BRISKET POINT END - 2.jpg"
+            "assets/img/products/young-bull/young-bull-brisket-point-end.jpg"
         ]
     },
     {
@@ -279,9 +279,9 @@ const PRODUCTS = [
         category: "young-bull",
         title: "Heel Muscle / Shank (Morcillo / Jarrete)",
         description: "Gelatin-rich young bull shank cut perfect for traditional stews and braises · Fresh & Frozen",
-        thumb: "assets/img/products/young-bull/HEEL MUSCLE_1.jpg",
+        thumb: "assets/img/products/young-bull/young-bull-heel-muscle.jpg",
         gallery: [
-            "assets/img/products/young-bull/HEEL MUSCLE_1.jpg"
+            "assets/img/products/young-bull/young-bull-heel-muscle.jpg"
         ]
     },
 
@@ -389,10 +389,10 @@ const PRODUCTS = [
         category: "piglets",
         title: "Whole Suckling Pig (Cochinillo Entero)",
         description: "Authentic whole Spanish suckling pig · Fresh & Vacuum Packed",
-        thumb: "assets/img/products/piglets/Fresco/tabladillo_frescos_cochinillo entero.jpg",
+        thumb: "assets/img/products/piglets/Fresco/suckling-pig-whole-fresh.jpg",
         gallery: [
-            "assets/img/products/piglets/Fresco/tabladillo_frescos_cochinillo entero.jpg",
-            "assets/img/products/piglets/Fresco/tabladillo_frescos_cochinillo entero_envasado.jpg"
+            "assets/img/products/piglets/Fresco/suckling-pig-whole-fresh.jpg",
+            "assets/img/products/piglets/Fresco/suckling-pig-whole-vacuum-packed.jpg"
         ]
     },
     {
@@ -400,11 +400,11 @@ const PRODUCTS = [
         category: "piglets",
         title: "Suckling Pig Forequarter (Cuarto Delantero)",
         description: "Fresh portioned suckling pig forequarter · Ready for oven roasting",
-        thumb: "assets/img/products/piglets/Fresco/tabladillo_frescos_cuarto delantero cochinillo.jpg",
+        thumb: "assets/img/products/piglets/Fresco/suckling-pig-forequarter-fresh.jpg",
         gallery: [
-            "assets/img/products/piglets/Fresco/tabladillo_frescos_cuarto delantero cochinillo.jpg",
-            "assets/img/products/piglets/Fresco/Cuarto de cochinillo envasado_Al Horno y Punto_Tabladillo 1.jpg",
-            "assets/img/products/piglets/Fresco/Cuarto de cochinillo envasado_Al Horno y Punto_Tabladillo 2.jpg"
+            "assets/img/products/piglets/Fresco/suckling-pig-forequarter-fresh.jpg",
+            "assets/img/products/piglets/Fresco/suckling-pig-forequarter-packed-1.jpg",
+            "assets/img/products/piglets/Fresco/suckling-pig-forequarter-packed-2.jpg"
         ]
     },
     {
@@ -412,10 +412,10 @@ const PRODUCTS = [
         category: "piglets",
         title: "Suckling Pig Rack / Ribs (Carré)",
         description: "Tender suckling pig rack rib primal · Vacuum packed",
-        thumb: "assets/img/products/piglets/Fresco/tabladillo_frescos_carre cochinillo_envasado2.jpg",
+        thumb: "assets/img/products/piglets/Fresco/suckling-pig-rack-packed-1.jpg",
         gallery: [
-            "assets/img/products/piglets/Fresco/tabladillo_frescos_carre cochinillo_envasado2.jpg",
-            "assets/img/products/piglets/Fresco/tabladillo_frescos_carre cochinillo_envasado3.jpg"
+            "assets/img/products/piglets/Fresco/suckling-pig-rack-packed-1.jpg",
+            "assets/img/products/piglets/Fresco/suckling-pig-rack-packed-2.jpg"
         ]
     },
     {
@@ -423,10 +423,10 @@ const PRODUCTS = [
         category: "piglets",
         title: "Suckling Pig Hind Shanks (Jamoncitos)",
         description: "Fresh portioned suckling pig hind shanks / mini hams",
-        thumb: "assets/img/products/piglets/Fresco/tabladillo_frescos_jamoncitos cochinillo.jpg",
+        thumb: "assets/img/products/piglets/Fresco/suckling-pig-hind-shanks-fresh.jpg",
         gallery: [
-            "assets/img/products/piglets/Fresco/tabladillo_frescos_jamoncitos cochinillo.jpg",
-            "assets/img/products/piglets/Fresco/tabladillo_frescos_jamoncitos cochinillo_envasado_2.jpg"
+            "assets/img/products/piglets/Fresco/suckling-pig-hind-shanks-fresh.jpg",
+            "assets/img/products/piglets/Fresco/suckling-pig-hind-shanks-packed.jpg"
         ]
     },
     {
@@ -434,9 +434,9 @@ const PRODUCTS = [
         category: "piglets",
         title: "Suckling Pig Shoulders (Paletillas)",
         description: "Fresh whole suckling pig shoulders trimmed for gourmet presentation",
-        thumb: "assets/img/products/piglets/Fresco/tabladillo_frescos_paletillas cochinillo.jpg",
+        thumb: "assets/img/products/piglets/Fresco/suckling-pig-shoulders-fresh.jpg",
         gallery: [
-            "assets/img/products/piglets/Fresco/tabladillo_frescos_paletillas cochinillo.jpg"
+            "assets/img/products/piglets/Fresco/suckling-pig-shoulders-fresh.jpg"
         ]
     },
     {
@@ -444,9 +444,9 @@ const PRODUCTS = [
         category: "piglets",
         title: "Suckling Pig Mask (Careta)",
         description: "Cleaned fresh suckling pig mask / head cut for traditional recipes",
-        thumb: "assets/img/products/piglets/Fresco/tabladillo_frescos_careta de cochinillo.jpg",
+        thumb: "assets/img/products/piglets/Fresco/suckling-pig-mask-fresh.jpg",
         gallery: [
-            "assets/img/products/piglets/Fresco/tabladillo_frescos_careta de cochinillo.jpg"
+            "assets/img/products/piglets/Fresco/suckling-pig-mask-fresh.jpg"
         ]
     },
     {
@@ -454,10 +454,10 @@ const PRODUCTS = [
         category: "piglets",
         title: "Pre-Roasted Whole Suckling Pig (Cochinillo Asado Entero)",
         description: "Slow pre-roasted authentic suckling pig · Crispy skin in 50 minutes",
-        thumb: "assets/img/products/piglets/Preasado/Packaging/Entero.jpg",
+        thumb: "assets/img/products/piglets/Preasado/Packaging/suckling-pig-whole-roasted-pack.jpg",
         gallery: [
-            "assets/img/products/piglets/Preasado/Packaging/Entero.jpg",
-            "assets/img/products/piglets/Preasado/Producto/Entero-cochinillo-preasado-envasado-al-vacio.jpg"
+            "assets/img/products/piglets/Preasado/Packaging/suckling-pig-whole-roasted-pack.jpg",
+            "assets/img/products/piglets/Preasado/Producto/suckling-pig-whole-roasted-vacuum.jpg"
         ]
     },
     {
@@ -465,10 +465,10 @@ const PRODUCTS = [
         category: "piglets",
         title: "Pre-Roasted Half Suckling Pig (Medio Cochinillo Asado)",
         description: "Slow-cooked half suckling pig in natural juices · 5 servings",
-        thumb: "assets/img/products/piglets/Preasado/Packaging/Medio.jpg",
+        thumb: "assets/img/products/piglets/Preasado/Packaging/suckling-pig-half-roasted-pack.jpg",
         gallery: [
-            "assets/img/products/piglets/Preasado/Packaging/Medio.jpg",
-            "assets/img/products/piglets/Preasado/Producto/Medio-cochinillo-preasado-envasado-al-vacio.jpg"
+            "assets/img/products/piglets/Preasado/Packaging/suckling-pig-half-roasted-pack.jpg",
+            "assets/img/products/piglets/Preasado/Producto/suckling-pig-half-roasted-vacuum.jpg"
         ]
     },
     {
@@ -476,11 +476,11 @@ const PRODUCTS = [
         category: "piglets",
         title: "Pre-Roasted Suckling Pig Quarter (Cuarto Asado)",
         description: "Pre-roasted suckling pig quarter cut · Crispy & juicy in 30 minutes",
-        thumb: "assets/img/products/piglets/Preasado/Packaging/Cuarto.jpg",
+        thumb: "assets/img/products/piglets/Preasado/Packaging/suckling-pig-quarter-roasted-pack.jpg",
         gallery: [
-            "assets/img/products/piglets/Preasado/Packaging/Cuarto.jpg",
-            "assets/img/products/piglets/Preasado/Packaging/Cuarto Sin frio.jpg",
-            "assets/img/products/piglets/Preasado/Producto/Cuarto-de-cochinillo-preasado-envasado-al-vacio.jpg"
+            "assets/img/products/piglets/Preasado/Packaging/suckling-pig-quarter-roasted-pack.jpg",
+            "assets/img/products/piglets/Preasado/Packaging/suckling-pig-quarter-roasted-ambient.jpg",
+            "assets/img/products/piglets/Preasado/Producto/suckling-pig-quarter-roasted-vacuum.jpg"
         ]
     },
     {
@@ -488,10 +488,10 @@ const PRODUCTS = [
         category: "piglets",
         title: "Pre-Roasted Suckling Pig Shank (Jamoncito Asado)",
         description: "Individual pre-roasted suckling pig portion · Ready in oven or air fryer",
-        thumb: "assets/img/products/piglets/Preasado/Packaging/Jamoncito.jpg",
+        thumb: "assets/img/products/piglets/Preasado/Packaging/suckling-pig-shank-roasted-pack.jpg",
         gallery: [
-            "assets/img/products/piglets/Preasado/Packaging/Jamoncito.jpg",
-            "assets/img/products/piglets/Preasado/Producto/Jamoncito asado envasado_Tabladillo.jpg"
+            "assets/img/products/piglets/Preasado/Packaging/suckling-pig-shank-roasted-pack.jpg",
+            "assets/img/products/piglets/Preasado/Producto/suckling-pig-shank-roasted-vacuum.jpg"
         ]
     },
     {
@@ -499,13 +499,13 @@ const PRODUCTS = [
         category: "piglets",
         title: "Pre-Roasted Boneless Suckling Pig Rôti (Roti Asado)",
         description: "100% boneless rolled suckling pig rôti · Easy slicing & consistent portions",
-        thumb: "assets/img/products/piglets/Preasado/Packaging/Roti asado (1).jpg",
+        thumb: "assets/img/products/piglets/Preasado/Packaging/suckling-pig-roti-roasted-pack-1.jpg",
         gallery: [
-            "assets/img/products/piglets/Preasado/Packaging/Roti asado (1).jpg",
-            "assets/img/products/piglets/Preasado/Packaging/Roti asado (2).jpg",
-            "assets/img/products/piglets/Preasado/Packaging/Roti asado Sin frio.jpg",
-            "assets/img/products/piglets/Preasado/Producto/Roti preasado envasado FyC.jpg",
-            "assets/img/products/piglets/Preasado/Producto/Roti preasado envasado Sin Frio.jpg"
+            "assets/img/products/piglets/Preasado/Packaging/suckling-pig-roti-roasted-pack-1.jpg",
+            "assets/img/products/piglets/Preasado/Packaging/suckling-pig-roti-roasted-pack-2.jpg",
+            "assets/img/products/piglets/Preasado/Packaging/suckling-pig-roti-roasted-ambient.jpg",
+            "assets/img/products/piglets/Preasado/Producto/suckling-pig-roti-roasted-vacuum.jpg",
+            "assets/img/products/piglets/Preasado/Producto/suckling-pig-roti-roasted-vacuum-ambient.jpg"
         ]
     },
     {
@@ -513,10 +513,10 @@ const PRODUCTS = [
         category: "piglets",
         title: "Pre-Roasted Suckling Pig Cochifrito (Cochifrito Asado)",
         description: "Hand-cut suckling pig bites · Ultra-crispy tapas ready in 5 minutes",
-        thumb: "assets/img/products/piglets/Preasado/Packaging/Cochifrito.jpg",
+        thumb: "assets/img/products/piglets/Preasado/Packaging/suckling-pig-cochifrito-pack.jpg",
         gallery: [
-            "assets/img/products/piglets/Preasado/Packaging/Cochifrito.jpg",
-            "assets/img/products/piglets/Preasado/Producto/Cochifrito asado envasado_Tabladillo 1.jpg"
+            "assets/img/products/piglets/Preasado/Packaging/suckling-pig-cochifrito-pack.jpg",
+            "assets/img/products/piglets/Preasado/Producto/suckling-pig-cochifrito-vacuum.jpg"
         ]
     },
     {
@@ -524,10 +524,10 @@ const PRODUCTS = [
         category: "piglets",
         title: "Pre-Roasted Suckling Pig Chips (Chips de Cochinillo)",
         description: "Gourmet crispy suckling pig crackling chips for appetizers & snacking",
-        thumb: "assets/img/products/piglets/Preasado/Packaging/Chips.jpg",
+        thumb: "assets/img/products/piglets/Preasado/Packaging/suckling-pig-chips-pack.jpg",
         gallery: [
-            "assets/img/products/piglets/Preasado/Packaging/Chips.jpg",
-            "assets/img/products/piglets/Preasado/Producto/Chips asado envasado_Tabladillo 1.jpg"
+            "assets/img/products/piglets/Preasado/Packaging/suckling-pig-chips-pack.jpg",
+            "assets/img/products/piglets/Preasado/Producto/suckling-pig-chips-vacuum.jpg"
         ]
     },
     {
@@ -535,10 +535,10 @@ const PRODUCTS = [
         category: "piglets",
         title: "Suckling Pig Roast ¡Al Momento! (Lata)",
         description: "Ambient shelf-stable gourmet suckling pig confit roast in a can",
-        thumb: "assets/img/products/piglets/Preasado/Packaging/lata cochinillo al momento.jpg",
+        thumb: "assets/img/products/piglets/Preasado/Packaging/suckling-pig-roast-can-pack.jpg",
         gallery: [
-            "assets/img/products/piglets/Preasado/Packaging/lata cochinillo al momento.jpg",
-            "assets/img/products/piglets/Preasado/Producto/lata cochinillo al momento 2.jpg"
+            "assets/img/products/piglets/Preasado/Packaging/suckling-pig-roast-can-pack.jpg",
+            "assets/img/products/piglets/Preasado/Producto/suckling-pig-roast-can-open.jpg"
         ]
     },
 

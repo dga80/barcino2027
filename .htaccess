@@ -5,9 +5,11 @@ Options -Indexes
 <IfModule mod_rewrite.c>
     RewriteEngine On
 
-    # Bloquear acceso directo a api/PHPMailer/ y admin/config.php
+    # Bloquear acceso directo a api/PHPMailer/, admin/config*, archivos de datos y documentos fuente de noticias
     RewriteRule ^api/PHPMailer/ - [F,L]
-    RewriteRule ^admin/config\.php$ - [F,L]
+    RewriteRule ^admin/config(\.example)?\.php$ - [F,L]
+    RewriteRule ^DATOS_HOSTING_PIENSASOLUTIONS\.txt$ - [F,L]
+    RewriteRule ^noticias/.*\.(docx|rtf|txt)$ - [F,L]
 
     # Redirigir HTTP o dominio sin www -> https://www.barcinomeats.co.uk
     RewriteCond %{HTTPS} !=on [OR]
@@ -22,10 +24,16 @@ Options -Indexes
 
 # Cabeceras de seguridad
 <IfModule mod_headers.c>
+    Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
     Header always set X-Content-Type-Options "nosniff"
     Header always set X-Frame-Options "SAMEORIGIN"
     Header always set Referrer-Policy "strict-origin-when-cross-origin"
     Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+</IfModule>
+
+# Tipos MIME modernos
+<IfModule mod_mime.c>
+    AddType image/webp .webp
 </IfModule>
 
 # Compresión GZIP

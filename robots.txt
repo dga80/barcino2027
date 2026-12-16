@@ -1,5 +1,23 @@
 User-agent: *
 Allow: /
 Disallow: /api/
+Disallow: /admin/
+Disallow: /dark-creative/
+Disallow: /material/
+Disallow: /vendor/
+
+# AI Search & LLM Crawlers
+User-agent: OAI-SearchBot
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /dark-creative/
+Disallow: /material/
+Disallow: /vendor/
 
 Sitemap: https://www.barcinomeats.co.uk/sitemap.xml
