@@ -466,6 +466,11 @@ function h(string $str): string {
 
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
+        html, body {
+            max-width: 100%;
+            overflow-x: hidden;
+        }
+
         body {
             font-family: var(--font-body);
             background: radial-gradient(circle at top right, rgba(119, 20, 60, 0.45), transparent 48%), var(--bg-deep);
@@ -556,11 +561,12 @@ function h(string $str): string {
 
         /* Alerts */
         .flash {
-            max-width: 1220px;
-            margin: 1.25rem auto 0;
-            padding: 0.9rem 1.2rem;
+            width: calc(100% - 2rem);
+            max-width: 1180px;
+            margin: 1rem auto 0;
+            padding: 0.85rem 1.1rem;
             border-radius: 10px;
-            font-size: 0.95rem;
+            font-size: 0.92rem;
             display: flex;
             align-items: center;
             justify-content: space-between;
@@ -604,10 +610,12 @@ function h(string $str): string {
 
         /* Main container */
         .admin-shell {
+            width: 100%;
             max-width: 1220px;
             margin: 0 auto;
             padding: 1.75rem 1.5rem 4rem;
             display: grid;
+            grid-template-columns: minmax(0, 1fr);
             gap: 2rem;
         }
 
@@ -616,6 +624,7 @@ function h(string $str): string {
             grid-template-columns: minmax(0, 1.35fr) minmax(300px, 0.9fr);
             gap: 1.75rem;
             align-items: start;
+            min-width: 0;
         }
 
         .panel {
@@ -623,6 +632,9 @@ function h(string $str): string {
             border: 1px solid var(--border-subtle);
             border-radius: 16px;
             padding: 1.6rem;
+            min-width: 0;
+            width: 100%;
+            overflow-wrap: break-word;
         }
         .panel-header {
             display: flex;
@@ -658,6 +670,8 @@ function h(string $str): string {
         input[type="date"],
         textarea {
             width: 100%;
+            max-width: 100%;
+            min-width: 0;
             background: var(--surface-2);
             border: 1px solid var(--border-subtle);
             border-radius: 10px;
@@ -880,8 +894,9 @@ function h(string $str): string {
         /* Published articles list */
         .articles-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+            grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr));
             gap: 1.25rem;
+            min-width: 0;
         }
         .article-item {
             background: var(--surface-2);
@@ -943,12 +958,53 @@ function h(string $str): string {
         .dialog-actions { display: flex; justify-content: flex-end; gap: 0.7rem; }
 
         @media (max-width: 960px) {
-            .editor-layout { grid-template-columns: 1fr; }
+            .editor-layout { grid-template-columns: minmax(0, 1fr); }
             .preview-sticky { position: static; }
         }
         @media (max-width: 600px) {
-            .field-row, .engine-controls { grid-template-columns: 1fr; }
-            .topbar { flex-wrap: wrap; }
+            .topbar {
+                position: static;
+                flex-wrap: wrap;
+                padding: 0.8rem 1rem;
+                gap: 0.75rem;
+            }
+            .topbar-brand { gap: 0.65rem; }
+            .topbar-brand img { height: 30px; }
+            .topbar-actions {
+                width: 100%;
+                justify-content: flex-start;
+                flex-wrap: wrap;
+            }
+            .flash {
+                width: calc(100% - 1.5rem);
+                margin: 0.85rem auto 0;
+            }
+            .admin-shell {
+                padding: 1rem 0.75rem 3rem;
+                gap: 1.25rem;
+            }
+            .panel {
+                padding: 1.15rem 1rem;
+                border-radius: 14px;
+            }
+            .panel-header {
+                flex-wrap: wrap;
+                margin-bottom: 1.1rem;
+            }
+            .field-row,
+            .engine-controls,
+            .articles-grid {
+                grid-template-columns: minmax(0, 1fr);
+            }
+            .mode-pills {
+                flex-direction: column;
+            }
+            .preview-stage {
+                padding: 0.85rem;
+            }
+            .login-card {
+                padding: 1.75rem 1.25rem;
+            }
         }
     </style>
 </head>
